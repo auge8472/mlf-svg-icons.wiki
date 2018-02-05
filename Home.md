@@ -1,1 +1,5 @@
-Welcome to the mlf-svg-icons wiki!
+## In General
+
+This icon collection contains the graphics for use with the theme [Responsive&nbsp;1](https://github.com/auge8472/mlf2-themes) for the forum software [My Little Forum](https://mylittleforum.net/) which can be downloaded from it's [Github repository](https://github.com/ilosuna/mylittleforum). One can include the icons into other themes or project. The icon collection is published under the terms of the [GNU General Public License v3.0](https://github.com/auge8472/mlf2-themes/blob/master/LICENSE).
+
+The intended and main purpose of this collection is to replace the icon set [Silk Icons](http://www.famfamfam.com/lab/icons/silk/) of the default theme of My Little Forum. Together with the theme Responsive&nbsp;1 I want to provide a new user interface (UI) for My Little Forum which can be used on a desktop browser with a high resolution on a large screen and also on a smartphone with high and low resolutions on small screens. The icon set adopts the general style of Silk Icons but tries to simplify it for better recognisability and, to be honest, because of me being an absolute beginner in SVG.
